@@ -53,3 +53,8 @@
   * 4주차까지 완성된 프로젝트에 Test Code 할 수 있는 만큼 적용하기
 
 ## Android Weekly
+* *Android Weekly 란?: [Android Weekly](https://androidweekly.net) 에서 매주 Android 에 대한 블로그, 뉴스 등에 대한 정보를 리스트업해서 메일로 보내줍니다.
+* 이 중 스터디원이 한번씩 번갈아 가면서 Android Weekly 글 중 원하는 글 7 가지만 리스트업 합니다.
+* 각 스터디원은 7 가지의 글 중 원하는 글을 번역하여 log repository 에 작성해서 올립니다.
+* 그 후 스터디 시작 30분 동안 이에 대해서 각자 생각하는 의견들을 이야기합니다.
+* Android weekly time 인 9:30 분까지 오는 것은 선택사항이며, 10:00 부터 발표가 시작되니 10:00 전에 오는 사람끼리 함께 모여 이야기합니다.
