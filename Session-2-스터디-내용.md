@@ -24,5 +24,32 @@
   * 발표자가 발표자료를 준비하지 못했다면 스터디에 참여할 자격이 없다고 판단됩니다. 따라서 다음주 발표자를 제외하고는 미리 발표자료를 준비 하시길 바랍니다.
   * 과제 리뷰 혹은 발표자료를 준비하기 어려울 경우에는 주말이 지나기 전에 다른사람과 날짜를 교환하는 것을 추천합니다.
 
-## 발표 및 과제리뷰 일정
+## 발표 및 과제리뷰 일정 (첨부파일 확인)
 ※ 이번 달 과제리뷰를 하지 않은 스터디원은 다음달에 우선적으로 과제리뷰를 합니다.
+
+## 발표 내용
+* 1주차 - Constraint Layout 및 레거시 코드(예제 프로젝트) 파악하기
+* 2주차 - Dagger2 & Motion Layout
+* 3주차 - Clean Architecture & MVVM
+* 4주차 - Kotlin Coroutine & Android KTX
+* 5주차 - Test Code (Espresso, Juint, Mockito)
+
+## 과제 내용
+* 공통 과제
+  * Android Weekly 리스트업 후 번역
+* 1주차
+  * 레거시 코드 이해해오기 (Retrofit, AAC 등 모르는것들을 찾아보면서 완벽하게는 아니더라도 과제를 진행할 수 있을 정도로)
+  * [Droid Knights - 지금은 Constraint Layout 시대, 안세원](https://www.youtube.com/watch?v=RkqMFLrpaT8) 영상 시청(선택)
+  * 현재 깃에 올라와 있는 프로젝트의 layout 을 가능한 전부 constraint layout 으로 변경하여 view layer 줄이기
+* 2주차
+  * Session2의 프로젝트에 Dagger2 적용하기
+  * Motion Layout 적용하기
+* 3주차
+  * Session2의 프로젝트에 MVVM / Clean Architecture 적용하여 프로젝트 구조 변경하기
+* 4주차
+  * 네트워크 등 비동기 작업을 코루틴으로 변경하기
+  * Android KTX 적용할수 있는 부분 적용하기
+* 5주차
+  * 4주차까지 완성된 프로젝트에 Test Code 할 수 있는 만큼 적용하기
+
+## Android Weekly
