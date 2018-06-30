@@ -1,1 +1,1 @@
-Welcome to the Week2-Project wiki!
+Welcome to the Session2-Project
