@@ -58,3 +58,11 @@
 * 각 스터디원은 7 가지의 글 중 원하는 글을 번역하여 log repository 에 작성해서 올립니다.
 * 그 후 스터디 시작 30분 동안 이에 대해서 각자 생각하는 의견들을 이야기합니다.
 * Android weekly time 인 9:30 분까지 오는 것은 선택사항이며, 10:00 부터 발표가 시작되니 10:00 전에 오는 사람끼리 함께 모여 이야기합니다.
+
+## 발표 참고자료
+* Motion Layout
+  * [Introduction to Motion Layout](https://medium.com/@camaelon)
+  * [Android ~ MotionLayout Sample Video](https://youtu.be/jX9LfuJT_pE)
+* Clean Architecture
+  * [Clean Architecture_드로이드 나이츠, 황성현](https://www.youtube.com/watch?v=3i2UfJmbAkE), [안드로이드에 Clean Architecture 적용하기_블로그](https://academy.realm.io/kr/posts/clean-architecture-in-android/)
+  * 
