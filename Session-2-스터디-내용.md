@@ -36,7 +36,7 @@
 
 ## 과제 내용
 * 공통 과제
-  * Android Weekly 리스트업 후 번역
+  * Android Weekly 리스트업 된 7가지 주제중 한가지 골라서 번역
 * 1주차
   * 레거시 코드 이해해오기 (Retrofit, AAC 등 모르는것들을 찾아보면서 완벽하게는 아니더라도 과제를 진행할 수 있을 정도로)
   * [Droid Knights - 지금은 Constraint Layout 시대, 안세원](https://www.youtube.com/watch?v=RkqMFLrpaT8) 영상 시청(선택)
