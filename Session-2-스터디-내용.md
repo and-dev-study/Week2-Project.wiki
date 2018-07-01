@@ -30,9 +30,16 @@
 ## 발표 내용
 * 1주차 - Constraint Layout 및 레거시 코드(예제 프로젝트) 파악하기
 * 2주차 - Dagger2 & Motion Layout
+  * Dagger2 - 1시간 30분
+  * Motion Layout - 30분
 * 3주차 - Clean Architecture & MVVM
+  * Clean Architecture - 1시간
+  * MVVM - 1시간
 * 4주차 - Kotlin Coroutine & Android KTX
+  * Kotlin Coroutine - 1시간
+  * Android KTX - 1시간
 * 5주차 - Test Code (Espresso, Juint, Mockito)
+  * 2사간
 
 ## 과제 내용
 * 공통 과제
